@@ -95,7 +95,7 @@
     --surface-2: #262a5a;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
     --text-primary: #f2f1ff;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
     --text-secondary: #a7abdb;  /* Softer text color (light lavender) for labels and small notes. */
-
+    font-family: "Changa One";
     /* ----- The emoji your assistant uses as its face ----- */
     /* --bot-face: "🤖"; */       /* Shown in the round badge at the top AND next to every bot message. Swap in any emoji, like "🦄", "🐱" or "🌟". Keep the quotation marks! */
     /* Want a picture instead?
@@ -105,7 +105,7 @@
        3. Search "Picture version" and uncomment the two rules under it
           (one for the top badge, one for the bot's messages).
        To go back to an emoji, undo all three steps. */
-    --bot-face: url("assets/OIP.jpeg"); /* Your picture: the folder name, a slash, then the file name. */
+    --bot-face: url("assets/image.webp"); /* Your picture: the folder name, a slash, then the file name. */
 
     /* ----- Motion ----- */
     --transition-speed: 0.25s;  /* How fast things smoothly change, like a button lifting when you hover over it. Bigger = slower (try 0.6s). */
@@ -126,12 +126,13 @@
 * {
     margin: 0;                  /* Removes the default space OUTSIDE every element. */
     padding: 0;                 /* Removes the default space INSIDE every element. */
-    box-sizing: border-box;     /* Makes width and height include the padding and border, so sizes are easier to predict. */
+    box-sizing: border-box; 
+    font-family: "Changa One";    /* Makes width and height include the padding and border, so sizes are easier to predict. */
 }
 
 /* body is the whole visible page. */
 body {
-    font-family: 'Nunito', 'Segoe UI', system-ui, sans-serif; /* The font for all text. The browser uses the first one it has. Nunito is loaded from Google Fonts in index.html; the others are backups. */
+    font-family: "Changa One", system-ui, sans-serif; /* The font for all text. The browser uses the first one it has. Nunito is loaded from Google Fonts in index.html; the others are backups. */
     color: var(--text-primary);  /* Default text color for the whole page. */
     line-height: 1.6;            /* Space between lines of text: 1.6 times the text size. Bigger = airier. */
     min-height: 100vh;           /* The page is always at least as tall as the browser window. */
@@ -142,9 +143,7 @@ body {
        radial-gradient(SIZE at LEFT-POSITION TOP-POSITION, GLOW COLOR, fades to transparent by X%).
        The first glow in the list is drawn on top. */
     background:
-        radial-gradient(60rem 60rem at 12% -10%, rgba(139, 92, 255, 0.35), transparent 60%),  /* Purple glow peeking in from the top-left. */
-        radial-gradient(50rem 50rem at 110% 10%, rgba(224, 92, 200, 0.28), transparent 55%), /* Pink glow from just off the right edge. */
-        radial-gradient(45rem 45rem at 50% 120%, rgba(255, 209, 102, 0.14), transparent 60%),/* Faint yellow glow from below the bottom. */
+     url("assets/background.jpg");
         var(--background);       /* The solid background color underneath all the glows. */
     background-attachment: fixed; /* Keeps the glows still while you scroll, instead of scrolling away with the page. */
 }
@@ -160,9 +159,11 @@ body {
     overflow: hidden;           /* Hides anything that pokes outside the header (so the shine doesn't spill out). */
     padding: 2.5rem 2rem 2.75rem; /* Space inside the banner: 2.5rem top, 2rem left and right, 2.75rem bottom. Bigger = taller banner. */
     text-align: center;         /* Centers the title and text. Try left or right. */
-    background: var(--brand-gradient); /* Fills the banner with your primary-to-secondary gradient. */
+    background: url("assets/back.jpg"); /* Fills the banner with your primary-to-secondary gradient. */
     border-bottom: 1px solid var(--border); /* A thin line along the bottom: 1px thick, solid, in the border color. */
-    box-shadow: var(--shadow);  /* Adds the shadow under the banner. */
+    box-shadow: var(--shadow);
+    font-family: "Changa One";
+      /* Adds the shadow under the banner. */
 }
 
 /* A slow shine sweeping across the header for personality.
