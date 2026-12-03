@@ -145,7 +145,7 @@ body {
     background-image:url("assets/background.jpg");
     background-size: cover;  
     background-attachment: fixed; /* Keeps the glows still while you scroll, instead of scrolling away with the page. */
-    background-size: 1000px;
+    background-size: 2000px;
 }
 
 0
