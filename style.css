@@ -142,9 +142,8 @@ body {
        Each radial-gradient is a round, blurry glow. Read them like:
        radial-gradient(SIZE at LEFT-POSITION TOP-POSITION, GLOW COLOR, fades to transparent by X%).
        The first glow in the list is drawn on top. */
-    background-image:
-     url("assets/background.jpg");
-    background-position: center;  
+    background-image:url("assets/background.jpg");
+    background-size: cover;  
     background-attachment: fixed; /* Keeps the glows still while you scroll, instead of scrolling away with the page. */
 }
 
