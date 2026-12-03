@@ -143,12 +143,12 @@ body {
        radial-gradient(SIZE at LEFT-POSITION TOP-POSITION, GLOW COLOR, fades to transparent by X%).
        The first glow in the list is drawn on top. */
     background-image:url("assets/background.jpg");
-    background-size: cover;  
+    background-position: center;  
     background-attachment: fixed; /* Keeps the glows still while you scroll, instead of scrolling away with the page. */
     background-size: 2000px;
 }
 
-0
+
 /* =====================================================================
    3. HEADER (the colorful banner at the top)
    ===================================================================== */
